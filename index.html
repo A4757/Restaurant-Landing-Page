@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TastyBites Restaurant</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">🍴 TastyBites</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#offers">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero text-center text-white d-flex align-items-center justify-content-center">
+    <div>
+      <h1 class="display-4 fw-bold">Welcome to TastyBites</h1>
+      <p class="lead">Delicious meals made with love & fresh ingredients</p>
+      <a href="#menu" class="btn btn-warning btn-lg mt-3">View Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Our Menu</h2>
+      <div class="row">
+        <!-- Menu Item 1 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1606755962773-d324d30e8f14" class="card-img-top" alt="Pizza">
+            <div class="card-body">
+              <h5 class="card-title">Cheese Burst Pizza</h5>
+              <p class="card-text">Loaded with mozzarella, cheddar, and fresh toppings.</p>
+              <p class="text-success fw-bold">$8.99</p>
+              <button class="btn btn-dark">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Item 2 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1606755964213-f2b0aede3a0a" class="card-img-top" alt="Burger">
+            <div class="card-body">
+              <h5 class="card-title">Classic Beef Burger</h5>
+              <p class="card-text">Juicy beef patty with lettuce, tomato & cheese.</p>
+              <p class="text-success fw-bold">$7.49</p>
+              <button class="btn btn-dark">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Item 3 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141" class="card-img-top" alt="Pasta">
+            <div class="card-body">
+              <h5 class="card-title">Creamy Alfredo Pasta</h5>
+              <p class="card-text">Rich, creamy sauce with herbs and parmesan cheese.</p>
+              <p class="text-success fw-bold">$9.99</p>
+              <button class="btn btn-dark">Order Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers Section -->
+  <section id="offers" class="bg-light py-5 text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-3">Special Offers</h2>
+      <p class="lead">🎉 Get 20% off on your first order! Use code: <strong>WELCOME20</strong></p>
+      <button class="btn btn-warning" id="offerBtn">Grab Offer</button>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Contact Us</h2>
+      <p><strong>Address:</strong> 123 Main Street, Hyderabad, India</p>
+      <p><strong>Phone:</strong> +8395692974</p>
+      <p><strong>Email:</strong> gopiraj@gmail.com</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© 2025 TastyBites Restaurant | Designed by Ajay</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
